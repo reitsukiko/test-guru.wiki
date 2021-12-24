@@ -1,1 +1,1 @@
-er
+![](/Users/albinaadamova/Desktop/er-diagramm.png)
